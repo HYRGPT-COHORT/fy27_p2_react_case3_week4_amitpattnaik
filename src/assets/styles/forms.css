@@ -1,0 +1,81 @@
+.auth-page {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.form-card {
+  width: min(100%, 520px);
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #dce3e8;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgb(23 50 77 / 8%);
+}
+
+.form-card h1 {
+  margin-bottom: 12px;
+  font-size: 2.2rem;
+}
+
+.form-introduction {
+  margin-bottom: 28px;
+  color: #5b6b7a;
+  line-height: 1.6;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #17324d;
+  font-weight: 700;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px 12px;
+  color: #1f2933;
+  border: 1px solid #b9c4cc;
+  border-radius: 6px;
+}
+
+.form-group input:focus {
+  outline: 2px solid #f4b942;
+  outline-offset: 1px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 640px) {
+  .form-card {
+    padding: 24px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+}
+
+.form-switch {
+  margin: 24px 0 0;
+  color: #5b6b7a;
+  text-align: center;
+}
+
+.form-switch a {
+  color: #17324d;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.form-switch a:hover {
+  color: #a56b00;
+}

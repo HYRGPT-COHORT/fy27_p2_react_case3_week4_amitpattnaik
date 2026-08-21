@@ -1,0 +1,19 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  padding: 56px 8%;
+}
+
+@media (max-width: 640px) {
+  .main-content {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+}
